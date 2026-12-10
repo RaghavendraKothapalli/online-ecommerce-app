@@ -8,3 +8,9 @@ to create an online ecommerce user friendly
 3.shopping cart
 4.payment gateway
 5.tracking order
+
+# user registration 
+1.login and signup page
+2.Email and password
+3.otp and email verfication
+4.password set
